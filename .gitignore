@@ -1,0 +1,13 @@
+.env
+.env.*
+topic.txt
+remote-slots.txt
+WebView/
+*.WebView2/
+*.exe
+*.dll
+*.pdb
+*.log
+.vs/
+node_modules/
+remote/dist/

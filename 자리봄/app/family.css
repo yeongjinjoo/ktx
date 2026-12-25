@@ -1,0 +1,32 @@
+body{background:radial-gradient(ellipse at 50% 0,#e3eeff,transparent 68%),#f6f9fe;min-height:100vh}
+#home header{background:transparent;border:0}
+#manage{margin-left:auto;border:1px solid #cad9ef;border-radius:10px;padding:9px 16px;background:#ffffff99}
+#home main{display:block;text-align:center;margin:clamp(55px,14vh,156px) auto 0;max-width:1150px}
+#title{display:block;font-size:clamp(28px,4vw,42px);letter-spacing:-2px;color:#142c52;margin:0}
+#intro,#running{font-size:15px;color:#596e8d;margin:10px 0 0}
+#profiles{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin:48px auto}
+.person{display:flex;flex-direction:column;justify-content:flex-start;width:165px;padding:10px 4px;gap:4px;min-height:225px}
+.face{display:block;width:136px;aspect-ratio:1;border-radius:31%;margin-bottom:12px;box-shadow:0 12px 22px #0c35821a;transition:transform .16s}
+.person:hover .face,.person:focus-visible .face{outline:3px solid var(--blue);outline-offset:4px;transform:translateY(-4px)}
+.person b{font-size:19px;max-width:100%;overflow-wrap:anywhere}
+.person small{font-size:13px;color:var(--muted);font-weight:500}
+.person .watching{color:#087554}
+.plus{background:#f9fcff;color:var(--blue);border:2px dashed #b5c9e8;display:grid;place-items:center;font:300 56px/1 Arial;box-shadow:none}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0;background:#f4f7fc}
+#editor form{position:static;padding:0;border:none;box-shadow:none}
+fieldset{border:none;padding:0;margin:18px 0}
+legend,label{font-size:14px;color:var(--ink);font-weight:700}
+#icons,.buttons{display:flex;align-items:center;gap:12px;margin-top:12px}
+#icons button{padding:0;flex:1;min-width:0;border-radius:31%}
+#icons [aria-pressed=true]{outline:3px solid var(--blue);outline-offset:3px}
+#icons .face{width:100%;margin:0;box-shadow:none}
+#warning,#remove,.danger{color:#b23030}
+#editor #save{margin:0 0 0 auto;width:auto}
+#pair{max-height:94vh;overflow:auto;width:min(94vw,460px)}
+#pair p{font-size:14px;line-height:1.6;margin:12px 0;color:#485a74}
+#pair canvas{display:block;margin:auto;max-width:100%;height:auto;image-rendering:pixelated}
+#pair .primary{width:100%}
+#connection{font-weight:700}
+#update{font-size:14px;font-weight:700;margin:22px 0 0}
+#update button{color:var(--blue);text-decoration:underline;padding:6px 10px;font-size:14px}
+@media(max-width:720px){#profiles{gap:10px;margin:24px auto}.person{width:130px;min-height:184px}.face{width:106px}#home main{margin-top:28px}}
